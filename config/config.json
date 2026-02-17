@@ -1,0 +1,25 @@
+{
+  "logging": {
+    "level": "INFO"
+  },
+  "mqtt": {
+    "host": "SOUND_PI_IP_OR_HOSTNAME",
+    "port": 1883,
+    "qos": 0,
+    "topics": {
+      "cmd": "escape/video/cmd",
+      "panic": "escape/video/panic",
+      "status": "escape/video/status",
+      "event": "escape/video/event"
+    }
+  },
+  "video": {
+    "base_path": "/home/pi/videos",
+    "player_bin": "mpv",
+    "player_args": [
+      "--cursor-autohide=no"
+    ],
+    "audio_device": null,
+    "volume": 100
+  }
+}

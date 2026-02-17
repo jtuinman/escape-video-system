@@ -1,0 +1,19 @@
+[Unit]
+Description=Escape Room Video Daemon
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/escape-video
+Environment=ESCAPE_VIDEO_CONFIG=/home/pi/escape-video/config/config.json
+ExecStart=/usr/bin/python3 /home/pi/escape-video/video_daemon.py
+Restart=always
+RestartSec=0.5
+KillMode=process
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
